@@ -19,7 +19,7 @@ A computer-vision application that detects faces in an uploaded image or webcam 
 Python, OpenCV, NumPy, Streamlit, HSEmotion-ONNX, ONNX Runtime.
 
 ## Run locally
-Python 3.10 or 3.11 is recommended.
+Python 3.11 or 3.14 is recommended.
 
 ```bash
 python -m venv .venv
