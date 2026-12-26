@@ -7,7 +7,7 @@
 This repository includes a Streamlit computer-vision project that detects faces from uploaded photos or webcam snapshots and estimates facial-expression categories using a pretrained ONNX model.
 
 ## Project files
-Deployed Streamlit app: https://plant-disease-detection-hari-srinivasan-26bit0138.streamlit.app/
+Deployed Streamlit app: https://real-time-facial-emotion-recognition-hari-srinivasan-26bit0138.streamlit.app/
 [Open the Facial Emotion Recognition project](https://github.com/Hari-Srinivasan-sde/Github-Practice/tree/main/facial-emotion-recognition)
 
 The project folder contains:
